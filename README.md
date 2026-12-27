@@ -12,8 +12,9 @@
 
 ## 🌐 Live Demo
 
-- **Frontend:** *(Paste your Vercel / Netlify link here)*
-- **Backend API:** *(Paste your Render link here)*
+- **Live-Demo** *(https://social-app-two-livid.vercel.app/)*
+- **Frontend:** *(https://social-app-two-livid.vercel.app)*
+- **Backend API:** *(https://socialapp-6pnm.onrender.com)*
 - **Source Code:** [vyshnavi-kamireddy/SocialAPP](https://github.com/vyshnavi-kamireddy/SocialAPP)
 
 ---
